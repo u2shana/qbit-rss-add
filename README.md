@@ -22,7 +22,7 @@
 pyinstaller --onefile --windowed --clean --name qbit-rss-add main.py
 ```
 
-构建产物位于 `dist\qbit-rss-add.exe`（已通过 `.gitignore` 忽略，不会被 Git 追踪）。
+构建产物位于 `dist\qbit-rss-add.exe`
 
 ## 主要功能
 
