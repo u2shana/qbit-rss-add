@@ -2,10 +2,27 @@
 
 一个零第三方依赖（仅使用 Python 标准库与 `tkinter`）的 Windows 桌面小工具，用于向 qBittorrent 内置 RSS 下载规则配置文件 `download_rules.json` 批量快速追加规则。
 
-## 启动方式
+## 使用方式
+
+### 下载 `.exe` 直接运行（推荐）
+
+- 前往 [GitHub Releases](https://github.com/u2shana/qbit-rss-add/releases) 下载 `qbit-rss-add.exe`，双击即可运行（无需安装 Python 环境）。
+- 工具的订阅源预设、自定义规则模板（`app_config.json`）及自动备份目录（`backups\`）均保存在 `.exe` 同级目录。
+
+### 从源码运行
 
 - 双击 [启动工具.bat](启动工具.bat)（无黑框启动）
 - 或命令行运行：`python main.py`
+
+### 自行构建 `.exe`
+
+需要已安装 `pyinstaller`，在项目根目录执行：
+
+```powershell
+pyinstaller --onefile --windowed --clean --name qbit-rss-add main.py
+```
+
+构建产物位于 `dist\qbit-rss-add.exe`（已通过 `.gitignore` 忽略，不会被 Git 追踪）。
 
 ## 主要功能
 
